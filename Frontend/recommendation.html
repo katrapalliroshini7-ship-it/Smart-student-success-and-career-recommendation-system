@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPath | Career Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Career<span>Path</span></div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="student.html">Student Form</a></li>
+            <li><a href="recommendation.html">Career Results</a></li>
+            <li><a href="skills.html">Skill Analysis</a></li>
+            <li><a href="report.html">Report</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="results-page">
+
+    <section class="results-heading">
+        <span class="tag">AI CAREER PREDICTION</span>
+        <h1>Your Career Recommendations</h1>
+        <p>
+            Explore career paths that match your academic performance,
+            skills, interests and aptitude.
+        </p>
+    </section>
+
+    <!-- Student Details -->
+    <section class="recommendation-section">
+
+        <div class="result-note">
+            <h2>Student Details</h2>
+
+            <p><strong>Name:</strong> <span id="displayName">Not available</span></p>
+            <p><strong>Student ID:</strong> <span id="displayId">Not available</span></p>
+            <p><strong>CGPA:</strong> <span id="displayCgpa">Not available</span></p>
+            <p><strong>Branch:</strong> <span id="displayBranch">Not available</span></p>
+            <p><strong>Skills:</strong> <span id="displaySkills">Not available</span></p>
+            <p><strong>Interests:</strong> <span id="displayInterests">Not available</span></p>
+            <p><strong>Aptitude:</strong> <span id="displayAptitude">Not available</span></p>
+        </div>
+
+        <div class="result-card primary-card">
+            <div class="result-icon">🎯</div>
+            <h2>Top Recommended Career</h2>
+            <h3 id="topCareer">Your career prediction will appear here</h3>
+            <p>
+                Your preferred career choice is displayed here.
+                The actual ML prediction will be connected later.
+            </p>
+        </div>
+
+        <h2 class="section-title">Other Career Opportunities</h2>
+
+        <div class="career-grid">
+
+            <div class="career-card">
+                <div class="result-icon">💻</div>
+                <h3>Software Developer</h3>
+                <p>Build software applications and solve programming problems.</p>
+            </div>
+
+            <div class="career-card">
+                <div class="result-icon">📊</div>
+                <h3>Data Scientist</h3>
+                <p>Analyze data and discover useful patterns and insights.</p>
+            </div>
+
+            <div class="career-card">
+                <div class="result-icon">🤖</div>
+                <h3>AI/ML Engineer</h3>
+                <p>Develop intelligent systems using machine learning.</p>
+            </div>
+
+            <div class="career-card">
+                <div class="result-icon">🔐</div>
+                <h3>Cyber Security Analyst</h3>
+                <p>Help protect computer systems and digital information.</p>
+            </div>
+
+        </div>
+
+        <div class="result-note">
+            <h2>Important Note</h2>
+            <p>
+                These are currently sample career opportunities.
+                Personalized ML recommendations will be connected later.
+            </p>
+        </div>
+
+        <a href="student.html" class="main-button">
+            Update Student Details →
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <h3>CareerPath</h3>
+    <p>Smart Student Success and Career Recommendation System</p>
+    <p>© 2026 CareerPath. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
