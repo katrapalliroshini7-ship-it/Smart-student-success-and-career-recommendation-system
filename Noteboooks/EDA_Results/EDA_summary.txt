@@ -1,0 +1,30 @@
+SMART STUDENT SUCCESS AND CAREER RECOMMENDATION SYSTEM
+============================================================
+
+1. DATASET OVERVIEW
+Total Students: 5000
+Total Columns: 26
+
+2. DATA QUALITY
+Total Missing Values: 0
+Total Duplicate Rows: 0
+
+3. NUMERICAL ANALYSIS
+Numerical Features: ['Age', 'Interest_Score', 'Motivation_Level', 'Self_Confidence', 'Stress_Level', 'Decision_Making_Ability', 'Creativity_Index', 'Risk_Tolerance', 'GPA', 'Math_Score', 'Programming_Skill', 'Analytical_Skill', 'Communication_Skill', 'Internship_Count', 'Daily_Study_Time', 'Online_Course_Usage', 'Device_Usage_Time', 'Focus_Duration', 'Sleep_Hours', 'Activity_Level']
+
+4. CAREER PREFERENCE ANALYSIS
+Most Preferred Career: Entrepreneur
+Number of Students: 875
+
+Career-wise Student Count:
+Career_Preference
+Entrepreneur         875
+Business Analyst     869
+Government Job       832
+Data Scientist       829
+Researcher           809
+Software Engineer    786
+
+5. CAREER VS GPA ANALYSIS
+Highest Average GPA Career: Government Job
+Average GPA: 8.05

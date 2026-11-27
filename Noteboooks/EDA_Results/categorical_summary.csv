@@ -1,0 +1,18 @@
+Column,Category,Count
+Gender,Female,1692
+Gender,Other,1665
+Gender,Male,1643
+Family_Income_Level,Low,1729
+Family_Income_Level,High,1653
+Family_Income_Level,Medium,1618
+Location,Rural,2547
+Location,Urban,2453
+Personality_Type,Extrovert,1719
+Personality_Type,Ambivert,1673
+Personality_Type,Introvert,1608
+Career_Preference,Entrepreneur,875
+Career_Preference,Business Analyst,869
+Career_Preference,Government Job,832
+Career_Preference,Data Scientist,829
+Career_Preference,Researcher,809
+Career_Preference,Software Engineer,786

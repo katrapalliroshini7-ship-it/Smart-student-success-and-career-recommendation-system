@@ -1,0 +1,1001 @@
+Actual Career,Predicted Career,Prediction Correct
+Entrepreneur,Government Job,False
+Software Engineer,Researcher,False
+Government Job,Data Scientist,False
+Researcher,Data Scientist,False
+Government Job,Entrepreneur,False
+Entrepreneur,Government Job,False
+Data Scientist,Business Analyst,False
+Business Analyst,Business Analyst,True
+Government Job,Business Analyst,False
+Entrepreneur,Data Scientist,False
+Researcher,Data Scientist,False
+Software Engineer,Data Scientist,False
+Entrepreneur,Researcher,False
+Software Engineer,Software Engineer,True
+Data Scientist,Researcher,False
+Government Job,Entrepreneur,False
+Data Scientist,Business Analyst,False
+Business Analyst,Data Scientist,False
+Business Analyst,Data Scientist,False
+Business Analyst,Entrepreneur,False
+Researcher,Entrepreneur,False
+Data Scientist,Researcher,False
+Entrepreneur,Business Analyst,False
+Business Analyst,Researcher,False
+Researcher,Entrepreneur,False
+Business Analyst,Government Job,False
+Government Job,Researcher,False
+Software Engineer,Software Engineer,True
+Data Scientist,Researcher,False
+Researcher,Business Analyst,False
+Software Engineer,Software Engineer,True
+Software Engineer,Business Analyst,False
+Software Engineer,Government Job,False
+Researcher,Data Scientist,False
+Data Scientist,Government Job,False
+Data Scientist,Software Engineer,False
+Data Scientist,Software Engineer,False
+Data Scientist,Data Scientist,True
+Researcher,Researcher,True
+Software Engineer,Business Analyst,False
+Data Scientist,Entrepreneur,False
+Government Job,Data Scientist,False
+Researcher,Data Scientist,False
+Business Analyst,Entrepreneur,False
+Business Analyst,Data Scientist,False
+Researcher,Business Analyst,False
+Researcher,Government Job,False
+Researcher,Business Analyst,False
+Entrepreneur,Researcher,False
+Entrepreneur,Business Analyst,False
+Researcher,Software Engineer,False
+Business Analyst,Entrepreneur,False
+Researcher,Entrepreneur,False
+Software Engineer,Government Job,False
+Business Analyst,Software Engineer,False
+Researcher,Researcher,True
+Software Engineer,Business Analyst,False
+Software Engineer,Software Engineer,True
+Government Job,Entrepreneur,False
+Researcher,Data Scientist,False
+Data Scientist,Government Job,False
+Data Scientist,Data Scientist,True
+Entrepreneur,Business Analyst,False
+Entrepreneur,Researcher,False
+Government Job,Business Analyst,False
+Business Analyst,Entrepreneur,False
+Government Job,Software Engineer,False
+Software Engineer,Entrepreneur,False
+Software Engineer,Entrepreneur,False
+Business Analyst,Software Engineer,False
+Business Analyst,Entrepreneur,False
+Data Scientist,Entrepreneur,False
+Software Engineer,Researcher,False
+Business Analyst,Business Analyst,True
+Software Engineer,Government Job,False
+Government Job,Entrepreneur,False
+Researcher,Business Analyst,False
+Data Scientist,Business Analyst,False
+Data Scientist,Researcher,False
+Entrepreneur,Researcher,False
+Government Job,Researcher,False
+Business Analyst,Business Analyst,True
+Entrepreneur,Researcher,False
+Entrepreneur,Business Analyst,False
+Business Analyst,Government Job,False
+Data Scientist,Business Analyst,False
+Software Engineer,Government Job,False
+Software Engineer,Government Job,False
+Data Scientist,Business Analyst,False
+Entrepreneur,Business Analyst,False
+Government Job,Government Job,True
+Business Analyst,Government Job,False
+Government Job,Business Analyst,False
+Entrepreneur,Data Scientist,False
+Entrepreneur,Researcher,False
+Entrepreneur,Entrepreneur,True
+Government Job,Business Analyst,False
+Entrepreneur,Software Engineer,False
+Entrepreneur,Entrepreneur,True
+Data Scientist,Entrepreneur,False
+Data Scientist,Data Scientist,True
+Business Analyst,Government Job,False
+Data Scientist,Data Scientist,True
+Entrepreneur,Government Job,False
+Data Scientist,Government Job,False
+Government Job,Government Job,True
+Entrepreneur,Researcher,False
+Government Job,Data Scientist,False
+Software Engineer,Government Job,False
+Researcher,Researcher,True
+Entrepreneur,Software Engineer,False
+Entrepreneur,Data Scientist,False
+Business Analyst,Government Job,False
+Business Analyst,Government Job,False
+Business Analyst,Entrepreneur,False
+Researcher,Researcher,True
+Data Scientist,Software Engineer,False
+Business Analyst,Researcher,False
+Researcher,Entrepreneur,False
+Data Scientist,Software Engineer,False
+Researcher,Entrepreneur,False
+Researcher,Government Job,False
+Data Scientist,Data Scientist,True
+Government Job,Software Engineer,False
+Entrepreneur,Entrepreneur,True
+Entrepreneur,Researcher,False
+Software Engineer,Business Analyst,False
+Software Engineer,Business Analyst,False
+Researcher,Data Scientist,False
+Business Analyst,Researcher,False
+Data Scientist,Business Analyst,False
+Software Engineer,Data Scientist,False
+Data Scientist,Business Analyst,False
+Business Analyst,Entrepreneur,False
+Data Scientist,Business Analyst,False
+Entrepreneur,Entrepreneur,True
+Data Scientist,Software Engineer,False
+Software Engineer,Business Analyst,False
+Software Engineer,Data Scientist,False
+Government Job,Government Job,True
+Entrepreneur,Researcher,False
+Data Scientist,Researcher,False
+Data Scientist,Business Analyst,False
+Software Engineer,Government Job,False
+Government Job,Software Engineer,False
+Data Scientist,Government Job,False
+Business Analyst,Entrepreneur,False
+Researcher,Government Job,False
+Researcher,Business Analyst,False
+Software Engineer,Government Job,False
+Entrepreneur,Government Job,False
+Software Engineer,Business Analyst,False
+Entrepreneur,Government Job,False
+Business Analyst,Government Job,False
+Software Engineer,Business Analyst,False
+Data Scientist,Business Analyst,False
+Entrepreneur,Data Scientist,False
+Entrepreneur,Business Analyst,False
+Entrepreneur,Business Analyst,False
+Data Scientist,Data Scientist,True
+Government Job,Business Analyst,False
+Business Analyst,Government Job,False
+Business Analyst,Data Scientist,False
+Business Analyst,Business Analyst,True
+Software Engineer,Government Job,False
+Software Engineer,Researcher,False
+Government Job,Data Scientist,False
+Software Engineer,Data Scientist,False
+Researcher,Government Job,False
+Business Analyst,Business Analyst,True
+Data Scientist,Data Scientist,True
+Data Scientist,Entrepreneur,False
+Data Scientist,Data Scientist,True
+Government Job,Entrepreneur,False
+Business Analyst,Data Scientist,False
+Business Analyst,Business Analyst,True
+Data Scientist,Business Analyst,False
+Researcher,Government Job,False
+Researcher,Researcher,True
+Entrepreneur,Data Scientist,False
+Data Scientist,Business Analyst,False
+Entrepreneur,Researcher,False
+Government Job,Researcher,False
+Entrepreneur,Data Scientist,False
+Researcher,Government Job,False
+Government Job,Data Scientist,False
+Business Analyst,Government Job,False
+Business Analyst,Government Job,False
+Business Analyst,Business Analyst,True
+Data Scientist,Researcher,False
+Entrepreneur,Researcher,False
+Researcher,Data Scientist,False
+Business Analyst,Researcher,False
+Government Job,Entrepreneur,False
+Government Job,Software Engineer,False
+Government Job,Researcher,False
+Data Scientist,Software Engineer,False
+Business Analyst,Software Engineer,False
+Entrepreneur,Government Job,False
+Researcher,Entrepreneur,False
+Entrepreneur,Government Job,False
+Researcher,Entrepreneur,False
+Entrepreneur,Researcher,False
+Entrepreneur,Entrepreneur,True
+Entrepreneur,Entrepreneur,True
+Entrepreneur,Business Analyst,False
+Data Scientist,Entrepreneur,False
+Entrepreneur,Data Scientist,False
+Entrepreneur,Business Analyst,False
+Researcher,Business Analyst,False
+Software Engineer,Entrepreneur,False
+Software Engineer,Entrepreneur,False
+Business Analyst,Data Scientist,False
+Business Analyst,Government Job,False
+Data Scientist,Business Analyst,False
+Data Scientist,Entrepreneur,False
+Entrepreneur,Business Analyst,False
+Government Job,Business Analyst,False
+Data Scientist,Entrepreneur,False
+Data Scientist,Government Job,False
+Business Analyst,Data Scientist,False
+Researcher,Business Analyst,False
+Data Scientist,Software Engineer,False
+Government Job,Business Analyst,False
+Business Analyst,Business Analyst,True
+Business Analyst,Data Scientist,False
+Data Scientist,Software Engineer,False
+Software Engineer,Entrepreneur,False
+Software Engineer,Software Engineer,True
+Software Engineer,Business Analyst,False
+Researcher,Entrepreneur,False
+Government Job,Entrepreneur,False
+Business Analyst,Business Analyst,True
+Researcher,Data Scientist,False
+Data Scientist,Business Analyst,False
+Software Engineer,Entrepreneur,False
+Researcher,Government Job,False
+Data Scientist,Government Job,False
+Government Job,Government Job,True
+Software Engineer,Software Engineer,True
+Business Analyst,Data Scientist,False
+Researcher,Government Job,False
+Entrepreneur,Entrepreneur,True
+Government Job,Government Job,True
+Entrepreneur,Software Engineer,False
+Business Analyst,Software Engineer,False
+Government Job,Government Job,True
+Government Job,Government Job,True
+Government Job,Business Analyst,False
+Business Analyst,Entrepreneur,False
+Data Scientist,Business Analyst,False
+Software Engineer,Researcher,False
+Government Job,Government Job,True
+Data Scientist,Government Job,False
+Business Analyst,Business Analyst,True
+Data Scientist,Entrepreneur,False
+Researcher,Entrepreneur,False
+Researcher,Software Engineer,False
+Entrepreneur,Entrepreneur,True
+Business Analyst,Government Job,False
+Business Analyst,Government Job,False
+Software Engineer,Business Analyst,False
+Researcher,Researcher,True
+Software Engineer,Entrepreneur,False
+Researcher,Entrepreneur,False
+Entrepreneur,Government Job,False
+Government Job,Government Job,True
+Researcher,Business Analyst,False
+Software Engineer,Data Scientist,False
+Software Engineer,Researcher,False
+Entrepreneur,Government Job,False
+Researcher,Researcher,True
+Business Analyst,Government Job,False
+Government Job,Entrepreneur,False
+Researcher,Government Job,False
+Researcher,Researcher,True
+Researcher,Business Analyst,False
+Business Analyst,Data Scientist,False
+Government Job,Researcher,False
+Software Engineer,Business Analyst,False
+Researcher,Government Job,False
+Entrepreneur,Researcher,False
+Data Scientist,Business Analyst,False
+Government Job,Entrepreneur,False
+Data Scientist,Government Job,False
+Data Scientist,Government Job,False
+Software Engineer,Researcher,False
+Data Scientist,Researcher,False
+Entrepreneur,Business Analyst,False
+Researcher,Business Analyst,False
+Researcher,Entrepreneur,False
+Researcher,Government Job,False
+Software Engineer,Data Scientist,False
+Business Analyst,Data Scientist,False
+Researcher,Government Job,False
+Business Analyst,Business Analyst,True
+Software Engineer,Entrepreneur,False
+Researcher,Business Analyst,False
+Researcher,Government Job,False
+Government Job,Government Job,True
+Entrepreneur,Data Scientist,False
+Data Scientist,Entrepreneur,False
+Data Scientist,Business Analyst,False
+Entrepreneur,Researcher,False
+Data Scientist,Entrepreneur,False
+Software Engineer,Data Scientist,False
+Entrepreneur,Government Job,False
+Entrepreneur,Researcher,False
+Software Engineer,Data Scientist,False
+Data Scientist,Business Analyst,False
+Researcher,Data Scientist,False
+Business Analyst,Data Scientist,False
+Researcher,Software Engineer,False
+Business Analyst,Business Analyst,True
+Business Analyst,Entrepreneur,False
+Software Engineer,Researcher,False
+Software Engineer,Researcher,False
+Government Job,Entrepreneur,False
+Researcher,Business Analyst,False
+Business Analyst,Researcher,False
+Researcher,Entrepreneur,False
+Government Job,Entrepreneur,False
+Researcher,Data Scientist,False
+Government Job,Government Job,True
+Government Job,Government Job,True
+Software Engineer,Data Scientist,False
+Software Engineer,Business Analyst,False
+Government Job,Researcher,False
+Researcher,Business Analyst,False
+Entrepreneur,Data Scientist,False
+Entrepreneur,Business Analyst,False
+Business Analyst,Business Analyst,True
+Entrepreneur,Government Job,False
+Business Analyst,Entrepreneur,False
+Data Scientist,Researcher,False
+Data Scientist,Software Engineer,False
+Entrepreneur,Entrepreneur,True
+Software Engineer,Business Analyst,False
+Business Analyst,Data Scientist,False
+Researcher,Entrepreneur,False
+Software Engineer,Data Scientist,False
+Data Scientist,Software Engineer,False
+Entrepreneur,Entrepreneur,True
+Researcher,Researcher,True
+Government Job,Government Job,True
+Researcher,Researcher,True
+Software Engineer,Entrepreneur,False
+Government Job,Business Analyst,False
+Software Engineer,Data Scientist,False
+Entrepreneur,Business Analyst,False
+Business Analyst,Entrepreneur,False
+Researcher,Data Scientist,False
+Business Analyst,Business Analyst,True
+Researcher,Business Analyst,False
+Researcher,Researcher,True
+Government Job,Business Analyst,False
+Data Scientist,Business Analyst,False
+Entrepreneur,Software Engineer,False
+Data Scientist,Researcher,False
+Entrepreneur,Government Job,False
+Software Engineer,Data Scientist,False
+Researcher,Researcher,True
+Government Job,Business Analyst,False
+Data Scientist,Software Engineer,False
+Government Job,Software Engineer,False
+Business Analyst,Researcher,False
+Researcher,Entrepreneur,False
+Entrepreneur,Data Scientist,False
+Government Job,Researcher,False
+Business Analyst,Business Analyst,True
+Data Scientist,Data Scientist,True
+Business Analyst,Data Scientist,False
+Software Engineer,Data Scientist,False
+Software Engineer,Business Analyst,False
+Entrepreneur,Researcher,False
+Entrepreneur,Researcher,False
+Government Job,Business Analyst,False
+Data Scientist,Data Scientist,True
+Government Job,Business Analyst,False
+Researcher,Researcher,True
+Software Engineer,Researcher,False
+Entrepreneur,Entrepreneur,True
+Researcher,Researcher,True
+Business Analyst,Software Engineer,False
+Data Scientist,Software Engineer,False
+Entrepreneur,Business Analyst,False
+Government Job,Data Scientist,False
+Government Job,Business Analyst,False
+Data Scientist,Government Job,False
+Researcher,Business Analyst,False
+Government Job,Business Analyst,False
+Government Job,Data Scientist,False
+Entrepreneur,Entrepreneur,True
+Government Job,Business Analyst,False
+Business Analyst,Software Engineer,False
+Software Engineer,Data Scientist,False
+Business Analyst,Business Analyst,True
+Software Engineer,Government Job,False
+Software Engineer,Entrepreneur,False
+Government Job,Data Scientist,False
+Software Engineer,Government Job,False
+Entrepreneur,Researcher,False
+Government Job,Business Analyst,False
+Entrepreneur,Government Job,False
+Researcher,Data Scientist,False
+Government Job,Entrepreneur,False
+Government Job,Researcher,False
+Entrepreneur,Software Engineer,False
+Government Job,Business Analyst,False
+Business Analyst,Data Scientist,False
+Researcher,Software Engineer,False
+Business Analyst,Business Analyst,True
+Software Engineer,Government Job,False
+Government Job,Entrepreneur,False
+Data Scientist,Business Analyst,False
+Government Job,Business Analyst,False
+Business Analyst,Entrepreneur,False
+Government Job,Entrepreneur,False
+Government Job,Data Scientist,False
+Entrepreneur,Entrepreneur,True
+Software Engineer,Software Engineer,True
+Researcher,Data Scientist,False
+Business Analyst,Entrepreneur,False
+Researcher,Software Engineer,False
+Software Engineer,Government Job,False
+Data Scientist,Business Analyst,False
+Data Scientist,Entrepreneur,False
+Business Analyst,Researcher,False
+Business Analyst,Government Job,False
+Researcher,Entrepreneur,False
+Researcher,Business Analyst,False
+Researcher,Business Analyst,False
+Software Engineer,Entrepreneur,False
+Entrepreneur,Government Job,False
+Business Analyst,Data Scientist,False
+Entrepreneur,Entrepreneur,True
+Entrepreneur,Entrepreneur,True
+Government Job,Government Job,True
+Researcher,Data Scientist,False
+Data Scientist,Business Analyst,False
+Researcher,Business Analyst,False
+Software Engineer,Researcher,False
+Government Job,Business Analyst,False
+Software Engineer,Data Scientist,False
+Entrepreneur,Entrepreneur,True
+Data Scientist,Entrepreneur,False
+Researcher,Entrepreneur,False
+Entrepreneur,Entrepreneur,True
+Data Scientist,Government Job,False
+Data Scientist,Researcher,False
+Researcher,Data Scientist,False
+Business Analyst,Software Engineer,False
+Software Engineer,Government Job,False
+Entrepreneur,Business Analyst,False
+Business Analyst,Business Analyst,True
+Business Analyst,Researcher,False
+Software Engineer,Data Scientist,False
+Data Scientist,Entrepreneur,False
+Entrepreneur,Software Engineer,False
+Government Job,Business Analyst,False
+Entrepreneur,Researcher,False
+Business Analyst,Researcher,False
+Data Scientist,Software Engineer,False
+Government Job,Entrepreneur,False
+Business Analyst,Data Scientist,False
+Business Analyst,Business Analyst,True
+Entrepreneur,Data Scientist,False
+Researcher,Data Scientist,False
+Entrepreneur,Researcher,False
+Business Analyst,Data Scientist,False
+Software Engineer,Data Scientist,False
+Entrepreneur,Business Analyst,False
+Data Scientist,Software Engineer,False
+Software Engineer,Entrepreneur,False
+Data Scientist,Entrepreneur,False
+Government Job,Government Job,True
+Researcher,Software Engineer,False
+Data Scientist,Business Analyst,False
+Software Engineer,Business Analyst,False
+Business Analyst,Data Scientist,False
+Software Engineer,Entrepreneur,False
+Entrepreneur,Business Analyst,False
+Business Analyst,Entrepreneur,False
+Business Analyst,Government Job,False
+Business Analyst,Entrepreneur,False
+Data Scientist,Business Analyst,False
+Researcher,Software Engineer,False
+Researcher,Researcher,True
+Business Analyst,Government Job,False
+Entrepreneur,Business Analyst,False
+Business Analyst,Researcher,False
+Business Analyst,Government Job,False
+Entrepreneur,Data Scientist,False
+Data Scientist,Data Scientist,True
+Entrepreneur,Data Scientist,False
+Business Analyst,Business Analyst,True
+Data Scientist,Data Scientist,True
+Business Analyst,Business Analyst,True
+Software Engineer,Researcher,False
+Entrepreneur,Entrepreneur,True
+Software Engineer,Data Scientist,False
+Business Analyst,Data Scientist,False
+Data Scientist,Data Scientist,True
+Software Engineer,Entrepreneur,False
+Software Engineer,Entrepreneur,False
+Data Scientist,Entrepreneur,False
+Software Engineer,Researcher,False
+Data Scientist,Data Scientist,True
+Entrepreneur,Software Engineer,False
+Business Analyst,Business Analyst,True
+Researcher,Business Analyst,False
+Researcher,Business Analyst,False
+Entrepreneur,Business Analyst,False
+Entrepreneur,Software Engineer,False
+Government Job,Government Job,True
+Data Scientist,Business Analyst,False
+Software Engineer,Business Analyst,False
+Business Analyst,Data Scientist,False
+Government Job,Government Job,True
+Business Analyst,Data Scientist,False
+Software Engineer,Government Job,False
+Government Job,Business Analyst,False
+Business Analyst,Entrepreneur,False
+Entrepreneur,Government Job,False
+Data Scientist,Business Analyst,False
+Researcher,Government Job,False
+Software Engineer,Business Analyst,False
+Entrepreneur,Business Analyst,False
+Entrepreneur,Business Analyst,False
+Government Job,Entrepreneur,False
+Business Analyst,Government Job,False
+Government Job,Business Analyst,False
+Business Analyst,Entrepreneur,False
+Researcher,Researcher,True
+Entrepreneur,Business Analyst,False
+Software Engineer,Entrepreneur,False
+Software Engineer,Researcher,False
+Entrepreneur,Data Scientist,False
+Software Engineer,Software Engineer,True
+Software Engineer,Entrepreneur,False
+Data Scientist,Entrepreneur,False
+Government Job,Business Analyst,False
+Entrepreneur,Entrepreneur,True
+Government Job,Researcher,False
+Entrepreneur,Software Engineer,False
+Software Engineer,Entrepreneur,False
+Government Job,Data Scientist,False
+Entrepreneur,Business Analyst,False
+Government Job,Entrepreneur,False
+Data Scientist,Researcher,False
+Data Scientist,Entrepreneur,False
+Researcher,Business Analyst,False
+Data Scientist,Researcher,False
+Government Job,Government Job,True
+Government Job,Data Scientist,False
+Government Job,Business Analyst,False
+Business Analyst,Government Job,False
+Government Job,Business Analyst,False
+Business Analyst,Business Analyst,True
+Entrepreneur,Business Analyst,False
+Government Job,Government Job,True
+Entrepreneur,Entrepreneur,True
+Business Analyst,Data Scientist,False
+Researcher,Entrepreneur,False
+Researcher,Government Job,False
+Researcher,Entrepreneur,False
+Entrepreneur,Researcher,False
+Business Analyst,Entrepreneur,False
+Business Analyst,Data Scientist,False
+Entrepreneur,Researcher,False
+Entrepreneur,Business Analyst,False
+Business Analyst,Data Scientist,False
+Business Analyst,Entrepreneur,False
+Software Engineer,Entrepreneur,False
+Software Engineer,Government Job,False
+Business Analyst,Business Analyst,True
+Business Analyst,Business Analyst,True
+Data Scientist,Business Analyst,False
+Business Analyst,Government Job,False
+Data Scientist,Business Analyst,False
+Data Scientist,Entrepreneur,False
+Government Job,Entrepreneur,False
+Researcher,Software Engineer,False
+Data Scientist,Business Analyst,False
+Government Job,Entrepreneur,False
+Software Engineer,Software Engineer,True
+Entrepreneur,Software Engineer,False
+Software Engineer,Researcher,False
+Government Job,Software Engineer,False
+Government Job,Entrepreneur,False
+Entrepreneur,Researcher,False
+Government Job,Researcher,False
+Government Job,Entrepreneur,False
+Data Scientist,Government Job,False
+Researcher,Business Analyst,False
+Government Job,Business Analyst,False
+Government Job,Government Job,True
+Researcher,Entrepreneur,False
+Entrepreneur,Business Analyst,False
+Researcher,Entrepreneur,False
+Business Analyst,Data Scientist,False
+Entrepreneur,Entrepreneur,True
+Researcher,Business Analyst,False
+Entrepreneur,Software Engineer,False
+Researcher,Data Scientist,False
+Researcher,Entrepreneur,False
+Government Job,Entrepreneur,False
+Software Engineer,Business Analyst,False
+Government Job,Government Job,True
+Entrepreneur,Business Analyst,False
+Data Scientist,Software Engineer,False
+Government Job,Government Job,True
+Data Scientist,Government Job,False
+Data Scientist,Entrepreneur,False
+Data Scientist,Data Scientist,True
+Researcher,Data Scientist,False
+Researcher,Business Analyst,False
+Data Scientist,Government Job,False
+Entrepreneur,Business Analyst,False
+Government Job,Data Scientist,False
+Government Job,Business Analyst,False
+Government Job,Entrepreneur,False
+Entrepreneur,Business Analyst,False
+Business Analyst,Data Scientist,False
+Data Scientist,Entrepreneur,False
+Business Analyst,Entrepreneur,False
+Business Analyst,Business Analyst,True
+Data Scientist,Government Job,False
+Software Engineer,Researcher,False
+Business Analyst,Entrepreneur,False
+Business Analyst,Researcher,False
+Software Engineer,Business Analyst,False
+Government Job,Entrepreneur,False
+Business Analyst,Entrepreneur,False
+Software Engineer,Government Job,False
+Government Job,Software Engineer,False
+Software Engineer,Researcher,False
+Government Job,Entrepreneur,False
+Government Job,Business Analyst,False
+Business Analyst,Software Engineer,False
+Government Job,Entrepreneur,False
+Entrepreneur,Software Engineer,False
+Researcher,Entrepreneur,False
+Data Scientist,Business Analyst,False
+Software Engineer,Government Job,False
+Business Analyst,Software Engineer,False
+Software Engineer,Researcher,False
+Government Job,Government Job,True
+Researcher,Data Scientist,False
+Researcher,Software Engineer,False
+Entrepreneur,Entrepreneur,True
+Entrepreneur,Entrepreneur,True
+Business Analyst,Government Job,False
+Government Job,Researcher,False
+Entrepreneur,Data Scientist,False
+Entrepreneur,Entrepreneur,True
+Government Job,Software Engineer,False
+Entrepreneur,Software Engineer,False
+Data Scientist,Data Scientist,True
+Researcher,Business Analyst,False
+Researcher,Researcher,True
+Data Scientist,Researcher,False
+Business Analyst,Entrepreneur,False
+Software Engineer,Government Job,False
+Government Job,Researcher,False
+Software Engineer,Government Job,False
+Government Job,Entrepreneur,False
+Business Analyst,Entrepreneur,False
+Government Job,Business Analyst,False
+Entrepreneur,Business Analyst,False
+Researcher,Data Scientist,False
+Software Engineer,Data Scientist,False
+Data Scientist,Software Engineer,False
+Software Engineer,Data Scientist,False
+Entrepreneur,Entrepreneur,True
+Researcher,Data Scientist,False
+Data Scientist,Software Engineer,False
+Entrepreneur,Researcher,False
+Software Engineer,Entrepreneur,False
+Business Analyst,Business Analyst,True
+Entrepreneur,Entrepreneur,True
+Software Engineer,Business Analyst,False
+Researcher,Researcher,True
+Entrepreneur,Software Engineer,False
+Data Scientist,Software Engineer,False
+Government Job,Data Scientist,False
+Business Analyst,Business Analyst,True
+Entrepreneur,Government Job,False
+Software Engineer,Government Job,False
+Software Engineer,Entrepreneur,False
+Business Analyst,Business Analyst,True
+Researcher,Business Analyst,False
+Entrepreneur,Entrepreneur,True
+Software Engineer,Data Scientist,False
+Business Analyst,Business Analyst,True
+Software Engineer,Government Job,False
+Entrepreneur,Entrepreneur,True
+Entrepreneur,Government Job,False
+Software Engineer,Researcher,False
+Business Analyst,Business Analyst,True
+Entrepreneur,Government Job,False
+Business Analyst,Data Scientist,False
+Researcher,Business Analyst,False
+Researcher,Software Engineer,False
+Business Analyst,Data Scientist,False
+Business Analyst,Entrepreneur,False
+Software Engineer,Entrepreneur,False
+Researcher,Data Scientist,False
+Government Job,Entrepreneur,False
+Entrepreneur,Government Job,False
+Software Engineer,Researcher,False
+Business Analyst,Entrepreneur,False
+Government Job,Entrepreneur,False
+Researcher,Entrepreneur,False
+Entrepreneur,Data Scientist,False
+Software Engineer,Entrepreneur,False
+Software Engineer,Data Scientist,False
+Software Engineer,Government Job,False
+Government Job,Data Scientist,False
+Researcher,Software Engineer,False
+Researcher,Business Analyst,False
+Software Engineer,Entrepreneur,False
+Data Scientist,Researcher,False
+Entrepreneur,Government Job,False
+Data Scientist,Business Analyst,False
+Data Scientist,Entrepreneur,False
+Entrepreneur,Data Scientist,False
+Researcher,Business Analyst,False
+Researcher,Data Scientist,False
+Data Scientist,Business Analyst,False
+Software Engineer,Entrepreneur,False
+Researcher,Researcher,True
+Government Job,Researcher,False
+Data Scientist,Business Analyst,False
+Data Scientist,Software Engineer,False
+Entrepreneur,Software Engineer,False
+Business Analyst,Data Scientist,False
+Researcher,Data Scientist,False
+Government Job,Researcher,False
+Data Scientist,Data Scientist,True
+Government Job,Government Job,True
+Software Engineer,Government Job,False
+Government Job,Researcher,False
+Business Analyst,Government Job,False
+Data Scientist,Data Scientist,True
+Researcher,Researcher,True
+Government Job,Government Job,True
+Data Scientist,Researcher,False
+Data Scientist,Entrepreneur,False
+Software Engineer,Data Scientist,False
+Business Analyst,Entrepreneur,False
+Researcher,Entrepreneur,False
+Data Scientist,Researcher,False
+Data Scientist,Business Analyst,False
+Data Scientist,Researcher,False
+Researcher,Entrepreneur,False
+Business Analyst,Business Analyst,True
+Researcher,Data Scientist,False
+Business Analyst,Government Job,False
+Government Job,Government Job,True
+Government Job,Data Scientist,False
+Business Analyst,Entrepreneur,False
+Entrepreneur,Entrepreneur,True
+Entrepreneur,Software Engineer,False
+Data Scientist,Business Analyst,False
+Business Analyst,Entrepreneur,False
+Software Engineer,Entrepreneur,False
+Data Scientist,Entrepreneur,False
+Data Scientist,Software Engineer,False
+Business Analyst,Researcher,False
+Business Analyst,Data Scientist,False
+Government Job,Business Analyst,False
+Data Scientist,Data Scientist,True
+Entrepreneur,Government Job,False
+Entrepreneur,Data Scientist,False
+Software Engineer,Software Engineer,True
+Data Scientist,Entrepreneur,False
+Researcher,Researcher,True
+Researcher,Researcher,True
+Government Job,Entrepreneur,False
+Researcher,Software Engineer,False
+Data Scientist,Researcher,False
+Entrepreneur,Entrepreneur,True
+Business Analyst,Government Job,False
+Entrepreneur,Government Job,False
+Data Scientist,Data Scientist,True
+Software Engineer,Researcher,False
+Entrepreneur,Researcher,False
+Researcher,Software Engineer,False
+Business Analyst,Data Scientist,False
+Software Engineer,Data Scientist,False
+Entrepreneur,Business Analyst,False
+Researcher,Software Engineer,False
+Government Job,Government Job,True
+Government Job,Business Analyst,False
+Entrepreneur,Entrepreneur,True
+Data Scientist,Business Analyst,False
+Software Engineer,Government Job,False
+Researcher,Government Job,False
+Business Analyst,Business Analyst,True
+Entrepreneur,Government Job,False
+Entrepreneur,Entrepreneur,True
+Entrepreneur,Entrepreneur,True
+Software Engineer,Entrepreneur,False
+Researcher,Business Analyst,False
+Data Scientist,Data Scientist,True
+Business Analyst,Business Analyst,True
+Business Analyst,Software Engineer,False
+Business Analyst,Business Analyst,True
+Government Job,Data Scientist,False
+Government Job,Entrepreneur,False
+Data Scientist,Data Scientist,True
+Software Engineer,Government Job,False
+Software Engineer,Entrepreneur,False
+Business Analyst,Data Scientist,False
+Business Analyst,Entrepreneur,False
+Software Engineer,Researcher,False
+Data Scientist,Entrepreneur,False
+Entrepreneur,Government Job,False
+Entrepreneur,Researcher,False
+Software Engineer,Software Engineer,True
+Government Job,Business Analyst,False
+Researcher,Entrepreneur,False
+Entrepreneur,Data Scientist,False
+Software Engineer,Entrepreneur,False
+Government Job,Data Scientist,False
+Software Engineer,Entrepreneur,False
+Researcher,Data Scientist,False
+Business Analyst,Entrepreneur,False
+Business Analyst,Government Job,False
+Business Analyst,Software Engineer,False
+Data Scientist,Entrepreneur,False
+Business Analyst,Business Analyst,True
+Data Scientist,Government Job,False
+Business Analyst,Researcher,False
+Entrepreneur,Government Job,False
+Government Job,Business Analyst,False
+Government Job,Entrepreneur,False
+Government Job,Government Job,True
+Entrepreneur,Entrepreneur,True
+Business Analyst,Government Job,False
+Researcher,Entrepreneur,False
+Government Job,Business Analyst,False
+Entrepreneur,Government Job,False
+Business Analyst,Software Engineer,False
+Software Engineer,Researcher,False
+Researcher,Business Analyst,False
+Entrepreneur,Business Analyst,False
+Entrepreneur,Government Job,False
+Software Engineer,Government Job,False
+Entrepreneur,Entrepreneur,True
+Government Job,Data Scientist,False
+Government Job,Entrepreneur,False
+Researcher,Business Analyst,False
+Software Engineer,Business Analyst,False
+Entrepreneur,Entrepreneur,True
+Entrepreneur,Government Job,False
+Entrepreneur,Data Scientist,False
+Researcher,Government Job,False
+Researcher,Business Analyst,False
+Entrepreneur,Entrepreneur,True
+Researcher,Researcher,True
+Business Analyst,Entrepreneur,False
+Data Scientist,Government Job,False
+Data Scientist,Data Scientist,True
+Entrepreneur,Entrepreneur,True
+Entrepreneur,Entrepreneur,True
+Business Analyst,Business Analyst,True
+Business Analyst,Government Job,False
+Business Analyst,Researcher,False
+Government Job,Researcher,False
+Researcher,Government Job,False
+Government Job,Government Job,True
+Data Scientist,Government Job,False
+Business Analyst,Entrepreneur,False
+Researcher,Entrepreneur,False
+Business Analyst,Government Job,False
+Software Engineer,Government Job,False
+Researcher,Software Engineer,False
+Government Job,Government Job,True
+Software Engineer,Data Scientist,False
+Business Analyst,Researcher,False
+Researcher,Business Analyst,False
+Government Job,Business Analyst,False
+Software Engineer,Data Scientist,False
+Researcher,Researcher,True
+Data Scientist,Government Job,False
+Software Engineer,Business Analyst,False
+Software Engineer,Government Job,False
+Software Engineer,Software Engineer,True
+Software Engineer,Government Job,False
+Government Job,Researcher,False
+Entrepreneur,Entrepreneur,True
+Data Scientist,Business Analyst,False
+Government Job,Business Analyst,False
+Government Job,Researcher,False
+Government Job,Government Job,True
+Government Job,Entrepreneur,False
+Researcher,Researcher,True
+Entrepreneur,Entrepreneur,True
+Data Scientist,Researcher,False
+Software Engineer,Data Scientist,False
+Business Analyst,Researcher,False
+Government Job,Government Job,True
+Government Job,Software Engineer,False
+Government Job,Software Engineer,False
+Entrepreneur,Government Job,False
+Government Job,Data Scientist,False
+Researcher,Government Job,False
+Government Job,Software Engineer,False
+Entrepreneur,Business Analyst,False
+Business Analyst,Business Analyst,True
+Researcher,Government Job,False
+Business Analyst,Researcher,False
+Software Engineer,Software Engineer,True
+Data Scientist,Business Analyst,False
+Software Engineer,Data Scientist,False
+Government Job,Entrepreneur,False
+Business Analyst,Data Scientist,False
+Data Scientist,Government Job,False
+Government Job,Government Job,True
+Entrepreneur,Business Analyst,False
+Software Engineer,Business Analyst,False
+Government Job,Government Job,True
+Software Engineer,Government Job,False
+Researcher,Government Job,False
+Business Analyst,Entrepreneur,False
+Government Job,Data Scientist,False
+Researcher,Government Job,False
+Entrepreneur,Entrepreneur,True
+Data Scientist,Business Analyst,False
+Software Engineer,Business Analyst,False
+Entrepreneur,Entrepreneur,True
+Business Analyst,Business Analyst,True
+Entrepreneur,Business Analyst,False
+Software Engineer,Business Analyst,False
+Data Scientist,Business Analyst,False
+Government Job,Researcher,False
+Government Job,Software Engineer,False
+Government Job,Entrepreneur,False
+Entrepreneur,Entrepreneur,True
+Data Scientist,Data Scientist,True
+Researcher,Data Scientist,False
+Entrepreneur,Researcher,False
+Entrepreneur,Data Scientist,False
+Business Analyst,Entrepreneur,False
+Business Analyst,Business Analyst,True
+Data Scientist,Software Engineer,False
+Business Analyst,Data Scientist,False
+Researcher,Business Analyst,False
+Software Engineer,Business Analyst,False
+Data Scientist,Government Job,False
+Data Scientist,Entrepreneur,False
+Business Analyst,Software Engineer,False
+Government Job,Business Analyst,False
+Data Scientist,Data Scientist,True
+Data Scientist,Entrepreneur,False
+Government Job,Researcher,False
+Software Engineer,Government Job,False
+Government Job,Government Job,True
+Data Scientist,Government Job,False
+Government Job,Researcher,False
+Government Job,Government Job,True
+Data Scientist,Entrepreneur,False
+Researcher,Business Analyst,False
+Government Job,Researcher,False
+Business Analyst,Researcher,False
+Business Analyst,Data Scientist,False
+Researcher,Entrepreneur,False
+Software Engineer,Entrepreneur,False
+Researcher,Software Engineer,False
+Business Analyst,Entrepreneur,False
+Researcher,Researcher,True
+Entrepreneur,Business Analyst,False
+Software Engineer,Researcher,False
+Researcher,Data Scientist,False
+Entrepreneur,Entrepreneur,True
+Data Scientist,Government Job,False
+Researcher,Software Engineer,False
+Software Engineer,Government Job,False
+Researcher,Data Scientist,False
+Software Engineer,Government Job,False
+Data Scientist,Entrepreneur,False
+Data Scientist,Entrepreneur,False
+Researcher,Business Analyst,False
+Data Scientist,Business Analyst,False
+Data Scientist,Software Engineer,False
+Business Analyst,Entrepreneur,False
+Data Scientist,Entrepreneur,False
+Entrepreneur,Researcher,False
+Data Scientist,Data Scientist,True
+Government Job,Entrepreneur,False
+Data Scientist,Government Job,False
+Researcher,Business Analyst,False
+Government Job,Data Scientist,False
+Data Scientist,Data Scientist,True
+Data Scientist,Business Analyst,False
+Software Engineer,Business Analyst,False
+Software Engineer,Software Engineer,True
+Researcher,Business Analyst,False
