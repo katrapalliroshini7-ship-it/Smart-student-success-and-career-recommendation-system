@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPath | Student Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Career<span>Path</span></div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="student.html">Student Form</a></li>
+            <li><a href="recommendation.html">Career Results</a></li>
+            <li><a href="skills.html">Skill Analysis</a></li>
+            <li><a href="report.html">Report</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="student-page">
+
+    <div class="form-heading">
+        <span class="tag">STUDENT PROFILE</span>
+        <h1>Student Information</h1>
+        <p>Tell us about yourself to discover suitable career paths.</p>
+    </div>
+
+    <form class="student-form" id="studentForm">
+
+        <div class="form-grid">
+
+            <!-- STUDENT INFORMATION -->
+
+            <div class="form-group">
+                <label for="studentName">Student Name</label>
+                <input type="text" id="studentName"
+                    name="studentName" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="studentId">Student ID</label>
+                <input type="text" id="studentId"
+                    name="studentId" placeholder="Enter your ID" required>
+            </div>
+
+            <!-- 24 ML MODEL FEATURES -->
+
+            <div class="form-group">
+                <label for="age">Age</label>
+                <input type="number" id="age" min="18" max="24" required>
+            </div>
+
+            <div class="form-group">
+                <label for="gender">Gender</label>
+                <select id="gender" required>
+                    <option value="">Select Gender</option>
+                    <option>Female</option>
+                    <option>Male</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="familyIncomeLevel">Family Income Level</label>
+                <select id="familyIncomeLevel" required>
+                    <option value="">Select Income Level</option>
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="location">Location</label>
+                <select id="location" required>
+                    <option value="">Select Location</option>
+                    <option>Rural</option>
+                    <option>Urban</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="interestScore">Interest Score (1–10)</label>
+                <input type="number" id="interestScore" min="1" max="10" required>
+            </div>
+
+            <div class="form-group">
+                <label for="motivationLevel">Motivation Level (1–10)</label>
+                <input type="number" id="motivationLevel" min="1" max="10" required>
+            </div>
+
+            <div class="form-group">
+                <label for="selfConfidence">Self Confidence (1–10)</label>
+                <input type="number" id="selfConfidence" min="1" max="10" required>
+            </div>
+
+            <div class="form-group">
+                <label for="stressLevel">Stress Level (1–10)</label>
+                <input type="number" id="stressLevel" min="1" max="10" required>
+            </div>
+
+            <div class="form-group">
+                <label for="personalityType">Personality Type</label>
+                <select id="personalityType" required>
+                    <option value="">Select Personality</option>
+                    <option>Introvert</option>
+                    <option>Extrovert</option>
+                    <option>Ambivert</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="decisionMakingAbility">Decision Making Ability (1–10)</label>
+                <input type="number" id="decisionMakingAbility" min="1" max="10" required>
+            </div>
+
+            <div class="form-group">
+                <label for="creativityIndex">Creativity Index (1–10)</label>
+                <input type="number" id="creativityIndex" min="1" max="10" required>
+            </div>
+
+            <div class="form-group">
+                <label for="riskTolerance">Risk Tolerance (1–10)</label>
+                <input type="number" id="riskTolerance" min="1" max="10" required>
+            </div>
+
+            <div class="form-group">
+                <label for="cgpa">GPA / CGPA (6–10)</label>
+                <input type="number" id="cgpa" name="cgpa"
+                    min="6" max="10" step="0.01" required>
+            </div>
+
+            <div class="form-group">
+                <label for="mathScore">Math Score (50–99)</label>
+                <input type="number" id="mathScore" min="50" max="99" required>
+            </div>
+
+            <div class="form-group">
+                <label for="programmingSkill">Programming Skill (40–99)</label>
+                <input type="number" id="programmingSkill" min="40" max="99" required>
+            </div>
+
+            <div class="form-group">
+                <label for="analyticalSkill">Analytical Skill (40–99)</label>
+                <input type="number" id="analyticalSkill" min="40" max="99" required>
+            </div>
+
+            <div class="form-group">
+                <label for="communicationSkill">Communication Skill (40–99)</label>
+                <input type="number" id="communicationSkill" min="40" max="99" required>
+            </div>
+
+            <div class="form-group">
+                <label for="internshipCount">Internship Count (0–4)</label>
+                <input type="number" id="internshipCount" min="0" max="4" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dailyStudyTime">Daily Study Time (Hours)</label>
+                <input type="number" id="dailyStudyTime"
+                    min="1.01" max="10" step="0.01" required>
+            </div>
+
+            <div class="form-group">
+                <label for="onlineCourseUsage">Online Course Usage (0–99)</label>
+                <input type="number" id="onlineCourseUsage" min="0" max="99" required>
+            </div>
+
+            <div class="form-group">
+                <label for="deviceUsageTime">Device Usage Time (Hours)</label>
+                <input type="number" id="deviceUsageTime"
+                    min="2" max="12" step="0.01" required>
+            </div>
+
+            <div class="form-group">
+                <label for="focusDuration">Focus Duration (Minutes)</label>
+                <input type="number" id="focusDuration" min="15" max="119" required>
+            </div>
+
+            <div class="form-group">
+                <label for="sleepHours">Sleep Hours</label>
+                <input type="number" id="sleepHours"
+                    min="4" max="9" step="0.01" required>
+            </div>
+
+            <div class="form-group">
+                <label for="activityLevel">Activity Level (1–10)</label>
+                <input type="number" id="activityLevel" min="1" max="10" required>
+            </div>
+
+            <!-- ADDITIONAL STUDENT PROFILE INFORMATION -->
+
+            <div class="form-group">
+                <label for="branch">Branch</label>
+                <select id="branch" name="branch" required>
+                    <option value="">Select Branch</option>
+                    <option value="CSE">Computer Science</option>
+                    <option value="AIML">CSE AI & ML</option>
+                    <option value="ECE">Electronics</option>
+                    <option value="EEE">Electrical</option>
+                    <option value="MECH">Mechanical</option>
+                    <option value="CIVIL">Civil</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="skills">Technical Skills</label>
+                <textarea id="skills" name="skills"
+                    placeholder="Example: Python, Java, SQL" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="interests">Interests</label>
+                <textarea id="interests" name="interests"
+                    placeholder="Example: AI, Data Science, Web Development" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="aptitude">Aptitude Level</label>
+                <select id="aptitude" name="aptitude" required>
+                    <option value="">Select Level</option>
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="career">Preferred Career</label>
+                <select id="career" name="career" required>
+                    <option value="">Select Career</option>
+                    <option value="Software Engineer">Software Engineer</option>
+                    <option value="Data Scientist">Data Scientist</option>
+                    <option value="Researcher">Researcher</option>
+                    <option value="Entrepreneur">Entrepreneur</option>
+                    <option value="Government Job">Government Job</option>
+                </select>
+            </div>
+
+        </div>
+
+        <button type="submit" class="submit-button">
+            Submit Details →
+        </button>
+
+    </form>
+
+</main>
+
+<footer>
+    <h3>CareerPath</h3>
+    <p>Smart Student Success and Career Recommendation System</p>
+    <p>© 2026 CareerPath. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
